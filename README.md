@@ -6,7 +6,7 @@ Add `facade-swift` as an ordinary Swift package dependency:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/your-org/facade-swift", from: "0.1.0")
+    .package(url: "https://github.com/jackhamilton/facade-swift", from: "0.1.0")
 ]
 ```
 
